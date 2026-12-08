@@ -84,6 +84,10 @@ Two sentences appear across the documents and mean the same thing:
 
 > The next one only after the user approves.
 
+## Changelog
+
+- **2026-12-08** — Added `references/33-rural-shot-lessons.md`: eleven hard-won lessons from a rural-realism short. Opening shot grammar (never open on a medium shot), hook priority (conflict vs. anomaly, one at a time), the 0.6-second fall rule, prop wear marks on paper documents, image-channel split, a spatial chain check before changing any shot, and 20–30 s grouping with split points on hard cuts.
+
 ## Related
 
 - [Profile](https://github.com/YGtemple) — all projects

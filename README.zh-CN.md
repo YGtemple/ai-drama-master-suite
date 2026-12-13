@@ -6,6 +6,8 @@
 
 # ai-drama-master-suite
 
+**原创技能架构设计：YGtemple**
+
 AI 短剧的制作管线——`SKILL.md` 定义方法，`cases/` 是它在四部片子上的应用。
 
 <sub>`SKILL.md` 125 KB · 四份制作记录</sub>

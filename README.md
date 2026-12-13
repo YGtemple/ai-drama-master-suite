@@ -6,6 +6,8 @@
 
 # ai-drama-master-suite
 
+**Original skill architecture: YGtemple**
+
 A production pipeline for AI short drama — `SKILL.md` defines the method, `cases/` shows it applied to four films.
 
 <sub>125 KB `SKILL.md` · four production records</sub>

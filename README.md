@@ -1,101 +1,25 @@
-<div align="right">
+# AI 短剧制作方法套件
 
-**[English](README.md)** · [简体中文](README.zh-CN.md)
+我把短剧制作里反复出现的问题整理成一套可检查的工作方法：先把故事和空间说清楚，再处理角色、道具与镜头连续性，最后核对成片。每个环节都有规则，也保留修正这些规则的经验。
 
-</div>
+## 从这里开始
 
-# ai-drama-master-suite
+| 文件或目录 | 内容 |
+| --- | --- |
+| [SKILL.md](SKILL.md) | 主工作流与全局约束 |
+| [references/](references/) | 剧本、分镜、资产、镜头、声音与交付参考 |
+| [cases/README.md](cases/README.md) | 案例入口与整理说明 |
 
-**Original skill architecture: YGtemple**
+## 使用方法
 
-A production pipeline for AI short drama — `SKILL.md` defines the method, `cases/` shows it applied to four films.
+从 SKILL.md 进入，带上项目梗概、已有剧本、角色与场景资料，以及本轮要完成的阶段。长规则按任务加载；生成前先锁定人称、空间、角色锚点和道具状态，产出后逐镜核对。
 
-<sub>125 KB `SKILL.md` · four production records</sub>
+## 当前状态
 
----
+当前仓库以主技能和分主题参考文档为主体。案例入口不等于仓库已收录每部作品的完整工程；实际材料以目录中可见文件为准。
 
-## What this is
+## 参考与许可
 
-Not a "one-click short drama generator". A **constraint system** — contracts, assertions and checklists that hold the non-determinism of generation inside an acceptable range.
+影片、方法和外部资料的具体引用保留在 references 中相应文件的出处位置。
 
-```
-SKILL.md          the method, 125 KB
-references/       topic-specific reference material
-cases/            four films, start to finish
-```
-
-Method and evidence sit together on purpose. Read the rule, then read what happened when it was applied.
-
-## What the method covers
-
-| Stage | Content |
-|---|---|
-| Script | three-layer structure (story / metaphor / intent), setup→payoff object list |
-| Assets | cross-age face anchoring, prop state splitting, material exclusion |
-| Storyboard | four camera parameters, four-part vocal direction, axis rules |
-| Video | first-frame vs character reference separation, per-segment sign-off, scrapped-take archiving |
-
-## The four cases
-
-Each is worth reading for a specific reason.
-
-### 反话 — a soul-companion story
-
-The **prop continuity table** is the part to look at. A single eraser runs across ten scenes through eight states — lent, gifted, filed alongside its old twin, pressed under a thermos, dropped, accumulated, worn to a stub, reset. Marked *must not skip*.
-
-Prop drift is one of the first things generation gets wrong, and one of the hardest to notice before the cut.
-
-### 国家的孩子 — documentary reconstruction
-
-35 frames classified into six shot scales, percentages computed, and the narrative centre derived from the distribution: close-ups and near shots total 43%, therefore the asset cards must specify facial detail — high-altitude flush, skin texture, wrinkle depth — in full.
-
-Every claim carries a frame number, so a later check can return to the evidence.
-
-### 一会儿 — first-person dog
-
-A report that turns a subjective disagreement into a **pronoun table**. Two rounds of feedback looked contradictory until the real issue was named: the sentence did not say who performs the action, so the reader attached "I" to the boy visible on screen.
-
-A writing fault, not a wrong choice of viewpoint. The table then fixes each pronoun to one referent for the whole film.
-
-### 凝视的接力 — generational gaze
-
-25 classic films × 5 narrative techniques, as an index. One evaluation dimension is **AI feasibility** — a direction can score high for reach and low for feasibility because scaffolding at height is a high-risk frame for generation.
-
-A good idea that cannot be rendered is still zero.
-
-## Practices that recur across the cases
-
-| Practice | Problem it solves |
-|---|---|
-| Main anchor + repeated bone structure across ages | face drift |
-| Fixed seed, low stylise/weird/chaos | cross-shot inconsistency |
-| ASCII plan view + axis rules | crossing the line, spatial confusion |
-| Prop continuity table tracing every state change | props mutating between cuts |
-| "Do not rebuild the room" repeated per group | the same place looking different each time |
-| Material exclusion ("not stone") | white objects rendered as marble |
-| Four-part vocal direction | voice drifting across shots |
-| One pronoun table for the whole film | ambiguity causing rework |
-| Film × technique matrix | no starting point when hunting for references |
-| Version correction log | the same mistake made twice |
-
-## Standing position
-
-Two sentences appear across the documents and mean the same thing:
-
-> Not fully automatic. Storyboard and character consistency still need human sign-off — an end-to-end run fails at exactly those two steps, and the rework costs more than checking by hand.
-
-> The next one only after the user approves.
-
-## Changelog
-
-- **2026-12-08** — Added `references/33-rural-shot-lessons.md`: eleven hard-won lessons from a rural-realism short. Opening shot grammar (never open on a medium shot), hook priority (conflict vs. anomaly, one at a time), the 0.6-second fall rule, prop wear marks on paper documents, image-channel split, a spatial chain check before changing any shot, and 20–30 s grouping with split points on hard cuts.
-
-## Related
-
-- [Profile](https://github.com/YGtemple) — all projects
-- [ai-film-production (archived)](https://github.com/YGtemple/ai-film-production)
-- [ai-drama-asset-prompts (archived)](https://github.com/YGtemple/ai-drama-asset-prompts)
-
-## License
-
-MIT
+许可文件：[LICENSE](LICENSE)。

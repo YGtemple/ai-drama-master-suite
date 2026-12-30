@@ -21,9 +21,9 @@
 3. [检查剪辑连续性](references/28-continuity-editing-rules.md)：切镜前后，是同一只手、同一只杯子、同一个动作吗？
 4. [安排声音](references/32-sound-design-reference.md)：放杯声是压在台词下面，还是留在停顿里？
 
-## 当前状态
+## 我把这套方法用在了哪里
 
-当前仓库以主技能和分主题参考文档为主体。案例入口不等于仓库已收录每部作品的完整工程；实际材料以目录中可见文件为准。
+想看一块白橡皮怎么从剧本走到分镜，可以翻我整理的[《反话》等四部作品的制作笔记](https://github.com/YGtemple/ai-drama-asset-prompts)。想看我怎么给 12 场戏分配 6 分钟，可以直接看[《北平的雪》时长复核表](https://github.com/YGtemple/ai-film-production/blob/main/beiping-snow/02_script/screenplay-timing-audit-v001.md)。
 
 ## 参考与许可
 
